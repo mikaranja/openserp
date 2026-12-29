@@ -1,5 +1,5 @@
 # Build
-FROM --platform=$BUILDPLATFORM golang:1.26.11-bookworm AS builder
+FROM --platform=$BUILDPLATFORM golang:1.26.12-bookworm AS builder
 
 WORKDIR /build
 
